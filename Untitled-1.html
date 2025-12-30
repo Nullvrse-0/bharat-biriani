@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bharat Biryani | Official Website</title>
+
+<!-- Luxury Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--maroon:#5a0f16;
+--saffron:#ff9933;
+--gold:#d4af37;
+--cream:#fff7ee;
+--dark:#111;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--cream);font-family:'Poppins',sans-serif;color:#222}
+
+/* HEADER */
+header{
+background:linear-gradient(90deg,var(--maroon),#2c070b);
+text-align:center;padding:30px 20px;
+}
+header h1{
+font-family:'Cinzel',serif;
+color:var(--gold);
+font-size:46px;
+}
+header p{
+font-family:'Great Vibes',cursive;
+color:var(--saffron);
+font-size:22px;
+}
+
+/* NAV */
+nav{
+display:flex;justify-content:center;gap:30px;
+background:#0e0e0e;padding:14px;
+position:sticky;top:0;z-index:999;
+}
+nav a{color:#fff;text-decoration:none;letter-spacing:1px}
+nav a:hover{color:var(--gold)}
+
+/* HERO */
+.hero{
+background:url("biryani.jpg") center/cover no-repeat;
+padding:150px 20px;text-align:center;
+position:relative;color:white;
+}
+.hero::after{
+content:"";position:absolute;inset:0;
+background:rgba(0,0,0,.6);
+}
+.hero-content{position:relative;z-index:1}
+.hero h2{
+font-family:'Playfair Display',serif;
+font-size:48px;color:var(--gold);
+}
+
+/* SECTION */
+section{padding:80px 20px;max-width:1150px;margin:auto}
+section h3{
+text-align:center;
+font-family:'Playfair Display',serif;
+font-size:36px;
+color:var(--maroon);
+margin-bottom:40px;
+}
+
+/* ABOUT */
+.about p{text-align:center;line-height:2}
+
+/* MENU */
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+.menu-item{
+background:#fff;border-radius:14px;
+padding:25px;
+box-shadow:0 8px 25px rgba(0,0,0,.12);
+border-top:4px solid var(--gold);
+}
+.menu-item h4{
+font-family:'Cinzel',serif;
+color:var(--maroon);
+}
+.price{color:var(--gold);font-weight:bold}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+.gallery img{
+width:100%;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+/* VIDEO */
+video{
+width:100%;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+/* CONTACT */
+.contact{text-align:center}
+.contact a{
+color:var(--maroon);
+font-weight:600;
+text-decoration:none;
+}
+
+/* CTA */
+.cta{
+background:linear-gradient(90deg,var(--maroon),#3b070b);
+color:white;text-align:center;
+padding:60px 20px;
+}
+.cta h3{
+font-family:'Cinzel',serif;
+color:var(--gold);
+}
+.cta button{
+margin:12px;padding:14px 32px;
+border:none;background:var(--gold);
+font-weight:bold;cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+background:#0e0e0e;color:#aaa;
+text-align:center;padding:20px;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+header h1{font-size:32px}
+.hero h2{font-size:30px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Bharat Biryani</h1>
+<p>Authentic Indian Taste in Kathmandu</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#video">Dum Process</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<div class="hero-content">
+<h2>Royal Dum Biryani</h2>
+</div>
+</div>
+
+<section id="about" class="about">
+<h3>Our Story</h3>
+<p>
+Bharat Biryani brings authentic Indian Dum Biryani to Kathmandu.
+Using premium basmati rice, pure spices, and slow Dum cooking,
+we serve royal taste at a price everyone can enjoy.
+</p>
+</section>
+
+<section id="menu">
+<h3>Signature Menu</h3>
+<div class="menu">
+<div class="menu-item"><h4>Chicken Dum Biryani</h4><p class="price">Rs. 300</p></div>
+<div class="menu-item"><h4>Special Bharat Biryani</h4><p class="price">Rs. 350</p></div>
+<div class="menu-item"><h4>Chicken Masala</h4><p class="price">Rs. 280</p></div>
+<div class="menu-item"><h4>Khuwa Lassi</h4><p class="price">Rs. 100</p></div>
+</div>
+</section>
+
+<section id="gallery">
+<h3>Gallery</h3>
+<div class="gallery">
+<img src="biryani.jpg">
+<img src="biryani.jpg">
+<img src="biryani.jpg">
+</div>
+</section>
+
+<section id="video">
+<h3>Dum Cooking Process</h3>
+<video controls>
+<source src="dum.mp4" type="video/mp4">
+</video>
+</section>
+
+<section id="contact" class="contact">
+<h3>Visit Us</h3>
+<p>📍 Chabahil Ganeshthan, Near Bharat Plaza, Kathmandu</p>
+<p>📞 <a href="tel:+977XXXXXXXXX">+977-XXXXXXXXX</a></p>
+<p>📧 <a href="mailto:bharatbiryani@gmail.com">bharatbiryani@gmail.com</a></p>
+<p>
+<a href="https://www.google.com/maps/search/Bharat+Biryani+Chabahil" target="_blank">
+📍 Find Us on Google Maps
+</a>
+</p>
+</section>
+
+<div class="cta">
+<h3>Experience Authentic Indian Dum Biryani</h3>
+<button onclick="location.href='tel:+977XXXXXXXXX'">Call for Pickup</button>
+<button onclick="location.href='https://www.google.com/maps/search/Bharat+Biryani+Chabahil'">Find Us on Maps</button>
+</div>
+
+<footer>
+© 2025 Bharat Biryani • Official Website
+</footer>
+
+</body>
+</html>
